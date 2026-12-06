@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Children's Departmental Store</title>
+  <meta name="description" content="Address, phone, hours and special orders for Children's Departmental Store, Pali.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Children's <span>Departmental Store</span></a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html" class="on">Contact</a>
+        <a class="cart-pill" href="shop.html">Cart (<span class="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="wrap contact">
+        <div>
+          <h1 style="font-size:2rem">Visit or call us</h1>
+          <p><span class="badge open-badge">Checking hours...</span></p>
+          <ul class="details">
+            <li><b>Address:</b> Q8GJ+G27, NH 65, Suraj Pole, Pali, Rajasthan 306401</li>
+            <li><b>Phone:</b> <a href="tel:+919252610910">9252610910</a></li>
+            <li><b>Hours:</b> 11:00 AM to 10:30 PM, every day</li>
+            <li><b>Delivery:</b> Free within 2 km, then ₹10 per km. Amba Mata Scheme to St. Paul's Sr. Sec. School, Pali.</li>
+            <li><b>Payment:</b> Cash and UPI</li>
+          </ul>
+          <p><a class="btn btn-blue" href="https://www.google.com/maps/search/?api=1&amp;query=Q8GJ%2BG27%20Pali%20Rajasthan" target="_blank" rel="noopener">Open in Google Maps</a>
+          <a class="btn" href="tel:+919252610910">Call now</a></p>
+        </div>
+        <div id="special">
+          <h2>Cakes, pastries and special orders</h2>
+          <p class="note">Karachi Bakery products, cakes and pastries are available on pre-order. We can also arrange bulk orders of items we do not stock.</p>
+          <form id="special-form">
+            <label for="kind">What do you need?</label>
+            <select id="kind" name="kind"><option>Karachi Bakery products</option><option>Cake or pastry pre-order</option><option>Bulk order</option><option>Item not in the shop</option></select>
+            <label for="details">Details</label><textarea id="details" name="details" rows="3" required placeholder="Item, flavour, weight or quantity"></textarea>
+            <label for="when">Needed by</label><input id="when" name="when" placeholder="Date and time">
+            <label for="sname">Your name</label><input id="sname" name="cname" required>
+            <label for="sphone">Phone number</label><input id="sphone" name="phone" type="tel" required pattern="[0-9+ ]{10,14}">
+            <p><button class="btn btn-blue" type="submit">Send on WhatsApp</button></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Children's Departmental Store, Suraj Pole, Pali, Rajasthan. Call 9252610910. &copy; <span class="year">2026</span></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

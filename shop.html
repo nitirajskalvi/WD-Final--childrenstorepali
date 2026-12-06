@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | Children's Departmental Store</title>
+  <meta name="description" content="Browse groceries and daily essentials and send your order on WhatsApp.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html">Children's <span>Departmental Store</span></a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="on">Shop</a>
+        <a href="contact.html">Contact</a>
+        <a class="cart-pill" href="shop.html">Cart (<span class="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <div class="shop">
+        <section aria-label="Products">
+          <h1 style="font-size:2rem">Shop</h1>
+          <p class="note">Prices are confirmed by the store on WhatsApp. Add what you need, then mention brand, size or weight in the notes.</p>
+          <div class="tools"><input id="search" type="search" placeholder="Search for an item, e.g. atta, soap, Maggi" aria-label="Search products"></div>
+          <div id="chips" class="chips" role="group" aria-label="Categories"></div>
+          <div id="products" class="products"></div>
+          <p id="empty" class="hidden">No items match your search. Try another word, or <a href="contact.html#special">send a special request</a>.</p>
+        </section>
+
+        <aside id="cart" class="cart" aria-label="Your order">
+          <h2 style="font-size:1.3rem">Your order <button id="cart-close" class="chip" type="button" style="float:right">Close</button></h2>
+          <p id="cart-empty" class="note">Your cart is empty. Add items to begin.</p>
+          <ul id="cart-list"></ul>
+          <form id="cart-form" class="hidden">
+            <label for="cname">Your name</label><input id="cname" name="cname" required autocomplete="name">
+            <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" required pattern="[0-9+ ]{10,14}" autocomplete="tel">
+            <label for="addr">Delivery address</label><textarea id="addr" name="addr" rows="2" required></textarea>
+            <label for="area">Area / colony (e.g. Amba Mata Scheme)</label><input id="area" name="area" required>
+            <label for="km">Distance from the store (km)</label><input id="km" name="km" type="number" min="0" step="0.1" required>
+            <p id="fee" class="note" aria-live="polite">Enter your distance to see the delivery charge.</p>
+            <label for="pay">Payment</label><select id="pay" name="pay"><option>Cash on delivery</option><option>UPI on delivery</option></select>
+            <label for="notes">Notes (brand, size, weight)</label><textarea id="notes" name="notes" rows="2"></textarea>
+            <p><button class="btn btn-blue" type="submit" style="width:100%">Send order on WhatsApp</button></p>
+            <button id="clear" class="chip" type="button">Clear cart</button>
+          </form>
+        </aside>
+      </div>
+    </div>
+    <button id="cart-toggle" class="btn btn-blue cart-toggle" type="button">View order (<span class="cart-count">0</span>)</button>
+  </main>
+  <footer class="site-footer">
+    <p>Children's Departmental Store, Suraj Pole, Pali, Rajasthan. Call 9252610910. &copy; <span class="year">2026</span></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
